@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <Title>Mi primera calculadora</Title>
+        <tittle>Calcular</tittle>
+        <hr>
+        <style>
+             body {
+            font-family: Arial, sans-serif;
+        }
+            .boton {width: 60;  height:30px;
+            display: inline; border: none; font-size: 13.5px;}
+
+            table tr th button {width: 85px; height: 35px; border: none; margin: 3px; border-radius: 10px; font-size: 18px; background-color: rgba(214, 214, 214, 0.5);}
+            table tr th button:hover {background-color: rgba(179, 179, 179, 0.5);}
+
+            table {padding-left: 60x;
+            margin-left: 60px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            border-radius: 5px;
+            border: 3px solid #ccc}
+
+            .div {width: 95%; height: 100px; border:  1px solid #000; text-align: left; border: 2px solid rgb(204, 204, 204, 0.8); border-radius: 5px; font-family: 'Times New Roman', Times, serif; margin: 4px;}
+            .divdos {text-align: left; padding:0%;}
+            .divvalores {padding: 5px; padding-left: 0%; text-align: left;} 
+            .divvalor {padding: 0%;text-align: left; color: rgb(0, 0, 0, 0.5) ; font-size: 13px;}
+
+
+        </style>
+    </head>
+    <body>
+        <table border="0">
+            <tr>
+                <th>
+                    <div class="div">
+                        <div class="divvalor">A calcular</div>
+                        <div id="output" class="divvalores">==></div>
+                        <div class="divvalor">Resultado</div> 
+                        <div class="divvalores" id="outputdos">==></div>
+                    </div>
+        
+        <button id="dividido">/</button><button id="punto">.</button><button id="por">*</button>
+        <br>
+        <button id="uno">1</button><button id="dos">2</button><button id="tres">3</button>
+        <br>
+        <button id="cuatro">4</button><button id="cinco" >5</button><button id="seis">6</button>
+        <br>
+        <button id="siete">7</button><button id="ocho">8</button><button id="nueve">9</button>
+        <br>
+        <button id="mas">+</button><button id="menos">-</button><button id="calcular">=</button>
+        <br>
+        <button id="borraruno">⌫</button>
+        <br>
+    </th>
+</tr>
+<tr>
+<th>
+    <button class="boton" id="borrar">Borrar todo</button>
+</th>
+    </tr>
+    
+        </table>
+
+        <script>
+            document.getElementById('borraruno').addEventListener('click', function() {
+var output = document.getElementById('output')
+var outputText = output.innerText;
+document.getElementById('outputdos').innerText = '==>';
+if (outputText.length > 3) {
+                output.innerText =outputText.slice(0, -1);
+            }
+});
+    </script>
+
+        
+            <script>
+                document.getElementById('dividido').addEventListener('click', function() {
+    document.getElementById('output')
+    document.getElementById('outputdos').innerText = '==>';
+    if (output.innerText.length < 23) {
+                output.innerText += '/';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+        </script>
+
+        <script>
+            document.getElementById('punto').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '.';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+    </script>
+    <script>
+        document.getElementById('por').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '*';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+
+        <script>
+       
+            document.getElementById('uno').addEventListener('click', function () {
+    document.getElementById('output')
+    document.getElementById('outputdos').innerText = '==>';
+    if (output.innerText.length < 23) {
+                output.innerText += '1';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+        </script>
+        <script>
+            document.getElementById('dos').addEventListener('click', function() {
+    document.getElementById('output')
+    document.getElementById('outputdos').innerText = '==>';
+    if (output.innerText.length < 23) {
+                output.innerText += '2';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+        </script>
+        <script>
+            document.getElementById('tres').addEventListener('click', function() {
+    document.getElementById('output')
+    document.getElementById('outputdos').innerText = '==>';
+    if (output.innerText.length < 23) {
+                output.innerText += '3';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+        </script>
+
+<script>
+    document.getElementById('cuatro').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '4';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});;
+</script>
+<script>
+    document.getElementById('cinco').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '5';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+
+<script>
+    document.getElementById('seis').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '6';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+
+<script>
+    document.getElementById('siete').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '7';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+
+<script>
+    document.getElementById('ocho').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '8';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+<script>
+    document.getElementById('nueve').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '9';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+<script>
+    document.getElementById('mas').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '+';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+<script>
+    document.getElementById('menos').addEventListener('click', function() {
+document.getElementById('output')
+document.getElementById('outputdos').innerText = '==>';
+if (output.innerText.length < 23) {
+                output.innerText += '-';
+            } else {
+                alert('Se alcanzó el límite de 20 caracteres.');
+            }
+});
+</script>
+
+<script>
+    var output = document.getElementById("output")
+    if (output.innerText.length > 22)
+        alert("exceso de números");
+</script>
+<script>
+    var ids = ['dividido', 'por', 'mas', 'menos'];
+        var elementos = {};
+
+        ids.forEach(function(id) {
+            elementos[id] = document.getElementById(id);
+            elementos[id].addEventListener('click', function() {
+                var outputdos = document.getElementById('outputdos')
+                var output = document.getElementById('output')
+                var calcular = document.getElementById('calcular').addEventListener('click', function() {
+                    outputdos.innerText = '==>Hola mundo'
+                    output.innerText = '==>'
+                })
+            });
+        });
+</script>
+<script>
+    document.getElementById('borrar').addEventListener('click', function() {
+        var output = document.getElementById('output')
+        var outputdos = document.getElementById('outputdos')
+        output.innerText = '==>'
+        outputdos.innerText = '==>'
+    })
+</script>
+
+
+       
+    </body>
+</html>
